@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+#menuss {
+    width: auto;
+    height: auto;
+    background-color: rgb(241, 227, 215);
+}
+
+.menu ul {
+    list-style: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.menu li {
+    border-right: 2px solid rgb(0, 0, 0);
+    display: inline-block;
+}
+
+.menu li a:hover {
+    background-color: rgb(221, 124, 34);
+}
+
+.menu li a {
+    display: block;
+    padding: 15px 30px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
